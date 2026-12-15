@@ -1,0 +1,17 @@
+2026-12-15T21:45:15.655Z run группа decision-service удалена
+2026-12-15T21:45:15.656Z run группа iceberg-sink удалена
+2026-12-15T21:45:15.692Z run топик vacancies удалён
+2026-12-15T21:45:15.692Z run топик answers удалён
+2026-12-15T21:45:15.730Z run топик vacancies создан заново: 1 партиция, retention.ms=-1
+2026-12-15T21:45:15.756Z run топик answers создан заново: 1 партиция, retention.ms=-1
+2026-12-15T21:45:16.326Z run таблица stream.vacancy_answers прошлого прогона удалена вместе со своими файлами
+2026-12-15T21:45:16.339Z run запущены монитор, приёмник и сервис модели (--backend regex)
+2026-12-15T21:45:16.962Z run обе группы стабильны, отправитель запущен: 150 вакансий с интервалом 0.5 с
+2026-12-15T21:47:12.707Z run сервис модели убит через SIGKILL (kill -9), offset группы decision-service в момент остановки 75
+2026-12-15T21:47:13.723Z run снимок kafka-consumer-groups.sh в groups_after_kill.txt: decision-service CURRENT-OFFSET 75, LOG-END-OFFSET 150, LAG 75, CONSUMER-ID decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6
+2026-12-15T21:49:13.803Z run снимок kafka-consumer-groups.sh в groups_before_restart.txt: decision-service CURRENT-OFFSET 75, LOG-END-OFFSET 150, LAG 75, CONSUMER-ID -
+2026-12-15T21:49:13.809Z run пауза 120 с прошла, сервис модели запущен снова; offset группы перед запуском 75
+2026-12-15T21:49:15.254Z run снимок kafka-consumer-groups.sh в groups_after_restart.txt: decision-service CURRENT-OFFSET 75, LOG-END-OFFSET 150, LAG 75, CONSUMER-ID decision-service-e8ba46ab-2199-443b-82c0-709dc530074a
+2026-12-15T21:51:20.079Z run все 150 вакансий обработаны и лежат в iceberg, жду два замера монитора с нулевым лагом
+2026-12-15T21:51:46.068Z run снимок kafka-consumer-groups.sh в groups_final.txt: decision-service CURRENT-OFFSET 150, LOG-END-OFFSET 150, LAG 0, CONSUMER-ID decision-service-e8ba46ab-2199-443b-82c0-709dc530074a
+2026-12-15T21:51:47.417Z run все сервисы остановлены, события прогона в events.json

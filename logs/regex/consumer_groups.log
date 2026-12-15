@@ -1,0 +1,289 @@
+=== 2026-12-15T21:45:16.391+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          -               0               -               decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          -               0               -               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:45:26.586+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          6               20              14              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          -               12              -               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:45:36.597+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          12              39              27              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          16              24              8               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:45:46.726+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          19              59              40              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          30              38              8               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:45:56.892+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          26              79              53              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          46              52              6               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:46:07.081+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          33              99              66              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          60              66              6               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:46:17.142+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          40              119             79              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          76              80              4               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:46:27.246+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          46              139             93              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          90              92              2               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:46:37.374+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          52              150             98              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          104             104             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:46:47.566+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          59              150             91              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          104             118             14              iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:46:57.743+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          67              150             83              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          120             134             14              iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:47:07.813+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          72              150             78              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          136             144             8               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:47:17.814+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          148             150             2               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:47:28.004+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:47:38.159+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:47:48.191+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              decision-service-df1536cd-389f-45a2-85b2-b2e41aa960d6 /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:47:58.384+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:48:08.556+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:48:18.725+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:48:28.927+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:48:38.954+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:48:49.130+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:48:59.133+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:49:09.308+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID     HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              -               -               -
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+Consumer group 'decision-service' has no active members.
+
+=== 2026-12-15T21:49:19.474+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          79              150             71              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             158             8               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:49:29.640+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          85              150             65              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          164             170             6               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:49:39.803+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          92              150             58              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          178             184             6               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:49:49.992+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          98              150             52              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          194             196             2               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:50:00.190+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          105             150             45              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          210             210             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:50:10.348+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          111             150             39              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          210             222             12              iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:50:20.511+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          118             150             32              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          224             236             12              iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:50:30.667+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          125             150             25              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          238             250             12              iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:50:40.830+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          131             150             19              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          254             262             8               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:50:51.012+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          137             150             13              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          268             274             6               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:51:01.192+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          144             150             6               decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          282             288             6               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:51:11.210+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          296             300             4               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:51:21.405+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          300             300             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:51:31.607+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          300             300             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+
+=== 2026-12-15T21:51:41.795+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          150             150             0               decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          300             300             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink
+

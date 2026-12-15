@@ -1,0 +1,40 @@
+{
+  "vacancies_per_minute": {
+    "first_run": 38.98,
+    "second_run": 38.45,
+    "both_runs_without_pause": 38.71,
+    "whole_stream_with_pause": 25.44,
+    "model_only": 39.18
+  },
+  "answers": {
+    "first_run": 75,
+    "second_run": 75
+  },
+  "inference_ms": {
+    "mean": 1531,
+    "median": 1526.0,
+    "p90": 1909,
+    "max": 1997
+  },
+  "sent_to_answer_s": {
+    "median": 138.5,
+    "p90": 261.3,
+    "max": 277.5
+  },
+  "stream_minutes": 5.9,
+  "decision_lag": {
+    "max": 98,
+    "at_kill": 78,
+    "before_restart": 75,
+    "final": 0,
+    "samples": 38
+  },
+  "sink_lag": {
+    "max": 14,
+    "final": 0
+  },
+  "kafka_minus_iceberg": {
+    "max": 98,
+    "final": 0
+  }
+}

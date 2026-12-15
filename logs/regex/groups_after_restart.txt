@@ -1,0 +1,6 @@
+# 2026-12-15T21:49:14.232+00:00
+GROUP            TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                           HOST            CLIENT-ID
+decision-service vacancies       0          75              150             75              decision-service-e8ba46ab-2199-443b-82c0-709dc530074a /172.18.0.1     decision-service
+
+GROUP           TOPIC           PARTITION  CURRENT-OFFSET  LOG-END-OFFSET  LAG             CONSUMER-ID                                       HOST            CLIENT-ID
+iceberg-sink    answers         0          150             150             0               iceberg-sink-b0166bd5-7b8d-4b1c-9d65-47660c7e22a1 /172.18.0.1     iceberg-sink

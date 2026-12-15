@@ -1,0 +1,22 @@
+{
+  "name": "regex",
+  "backend": "regex",
+  "decision_args": [
+    "--backend",
+    "regex"
+  ],
+  "vacancies": 150,
+  "kill_at": 75,
+  "pause_s": 120.0,
+  "producer_interval_s": 0.5,
+  "started_at": "2026-12-15T21:45:16.333+00:00",
+  "producer_started_at": "2026-12-15T21:45:16.962+00:00",
+  "killed_at": "2026-12-15T21:47:12.705+00:00",
+  "offset_at_kill": 75,
+  "offset_before_restart": 75,
+  "restarted_at": "2026-12-15T21:49:13.808+00:00",
+  "processed_at": "2026-12-15T21:51:20.079+00:00",
+  "finished_at": "2026-12-15T21:51:47.415+00:00",
+  "resume_offset_logged": 75,
+  "first_offset_after_restart": 75
+}
