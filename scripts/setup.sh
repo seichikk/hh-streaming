@@ -26,7 +26,14 @@ PYTHON="${PYTHON:-python3}"
 if [[ ! -x .venv/bin/python ]]; then
   "$PYTHON" -m venv .venv
 fi
-.venv/bin/python -m pip install -q -r requirements.txt
+if .venv/bin/python -m pip --version > /dev/null 2>&1; then
+  .venv/bin/python -m pip install -q -r requirements.txt
+elif command -v uv > /dev/null 2>&1; then
+  uv pip install -q --python .venv/bin/python -r requirements.txt
+else
+  .venv/bin/python -m ensurepip -q
+  .venv/bin/python -m pip install -q -r requirements.txt
+fi
 echo "окружение python готово: .venv"
 
 if [[ "${1:-}" != "model" ]]; then
